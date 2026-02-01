@@ -20,6 +20,12 @@ function ContactUs() {
     };
 
     console.log(contactUsInformation);
+
+    setName('');
+    setEmail('');
+    setPhone('');
+    setPhoneType('');
+    setComments('');
   };
 
   return (
